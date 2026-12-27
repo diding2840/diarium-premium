@@ -62,3 +62,4 @@ Set the daily reminder to a time you can actually keep, even if it is an odd one
 Diarium and Diarium Premium are products of their respective developer, and Windows is a trademark of Microsoft. Entries and media stay on the user's own machine unless the user chooses to move them.
 
 <!-- m:0024b18d59 -->
+
